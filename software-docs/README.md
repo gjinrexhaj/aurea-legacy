@@ -1,6 +1,6 @@
-# Aurea Software Documentation
+# Aurea Legacy Software Documentation
 
-This directory contains documentation for the TypeScript/TSX codebase of **Aurea** (sacred geometry construction app).
+This directory contains documentation for the TypeScript/TSX codebase of **Aurea Legacy** (sacred geometry construction app).
 
 ## Docs in this folder
 

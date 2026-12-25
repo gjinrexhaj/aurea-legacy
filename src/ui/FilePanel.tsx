@@ -45,7 +45,7 @@ export function FilePanel({
     const [isLoading, setIsLoading] = useState(false);
     const [showNewConfirm, setShowNewConfirm] = useState(false);
     const [showSaveDialog, setShowSaveDialog] = useState(false);
-    const [saveFileName, setSaveFileName] = useState('aurea-document');
+    const [saveFileName, setSaveFileName] = useState('aurea-legacy-document');
     const [showDocumentContent, setShowDocumentContent] = useState(false);
     const [documentAutoscroll, setDocumentAutoscroll] = useState(true);
     const documentContentRef = useRef<HTMLPreElement>(null);
@@ -332,7 +332,7 @@ export function FilePanel({
                                     type="text"
                                     value={saveFileName}
                                     onChange={(event) => setSaveFileName(event.target.value)}
-                                    placeholder="aurea-document"
+                                    placeholder="aurea-legacy-document"
                                 />
                             </label>
                             <div className="file-dialog-actions">

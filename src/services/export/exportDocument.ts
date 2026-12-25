@@ -73,7 +73,7 @@ export async function exportDocument(
   }
 
   const svgText = new XMLSerializer().serializeToString(svg);
-  const filename = `aurea-${options.target}.${options.format}`;
+  const filename = `aurea-legacy-${options.target}.${options.format}`;
 
   if (options.format === 'svg') {
     downloadBlob(new Blob([svgText], { type: 'image/svg+xml;charset=utf-8' }), filename);

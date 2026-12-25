@@ -6,7 +6,7 @@ import type { Tool } from '../../store/Tools.ts';
 import type { ViewSettings } from '../../ui/ViewSettings.ts';
 import type { GeometryLayer } from '../../geometry/GeometryLayer.ts';
 
-const DEFAULT_DOCUMENT_NAME = 'aurea-document';
+const DEFAULT_DOCUMENT_NAME = 'aurea-legacy-document';
 const LOCAL_STORAGE_KEY = 'aurea:current-document';
 const CAMERA_STORAGE_KEY = 'aurea:camera';
 const APPEARANCE_STORAGE_KEY = 'aurea:appearance';

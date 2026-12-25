@@ -41,7 +41,7 @@ export default function LandingPage() {
               aria-hidden="true"
               className="landing-page-logo-icon"
             />
-            Aurea
+            Aurea Legacy
           </a>
           <div className="landing-page-tabs">
             <a href="#landing-page-overview">Overview</a>
@@ -71,7 +71,7 @@ export default function LandingPage() {
               </span>
               <h1>Construct, don&apos;t sketch.</h1>
               <p className="landing-page-lede">
-                Aurea is a digital drafting table for classical geometric
+                Aurea Legacy is a digital drafting table for classical geometric
                 construction. It ships with a minimal toolset that adheres to
                 traditional compass-and-straightedge construction.
               </p>
@@ -541,7 +541,7 @@ export default function LandingPage() {
         <section className="landing-page-cta-final">
           <div className="landing-page-wrap">
             <h2>Pick up the compass.</h2>
-            <p>No install needed, Aurea runs in the browser.</p>
+            <p>No install needed, Aurea Legacy runs in the browser.</p>
             <Link
               to="/app"
               className="landing-page-btn landing-page-btn-primary"
@@ -554,7 +554,7 @@ export default function LandingPage() {
 
       <footer>
         <div className="landing-page-wrap landing-page-footer-row">
-          <span>© 2026 Aurea. Built with React.</span>
+          <span>© 2026 Aurea Legacy. Built with React.</span>
         </div>
       </footer>
     </div>
