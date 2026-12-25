@@ -289,7 +289,7 @@ This document covers every current `.ts` and `.tsx` file in the repository.
 - **Kind**: build config module
 - **Exports**: default `defineConfig(...)`
 - **Imports**: `defineConfig` from Vite, React plugin
-- **Responsibility**: Vite plugin setup and deployment base path (`/aurea/`).
+- **Responsibility**: Vite plugin setup and deployment base path (`/aurea-legacy/`).
 - **Used by**: Vite CLI/tooling.
 
 ---

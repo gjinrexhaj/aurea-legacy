@@ -120,5 +120,5 @@ Styling semantics:
 ## Build/deploy context
 
 - Build script: `tsc -b && vite build`
-- Deploy target base path: `/aurea/` (`vite.config.ts`)
+- Deploy target base path: `/aurea-legacy/` (`vite.config.ts`)
 - Deployment script uses `gh-pages` to publish `dist/`

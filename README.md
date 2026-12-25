@@ -1,6 +1,8 @@
-# Aurea
+# Aurea (legacy)
 
-Sacred geometry construction software. Currently under development.
+Sacred geometry construction software. This is the legacy version; a new version is being built from the ground up.
+
+[Live app](https://gjinrexhaj.github.io/aurea-legacy/)
 
 For SVG exports to Inkscape or other legacy SVG editors, select **SVG** in the
 Export panel and enable **Legacy SVG color syntax**. This uses `rgb(...)` colors

@@ -1,9 +1,9 @@
 {
-  "name": "aurea",
+  "name": "aurea-legacy",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://gjinrexhaj.github.io/aurea/",
+  "homepage": "https://gjinrexhaj.github.io/aurea-legacy/",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build && node scripts/create-spa-fallback.mjs",
