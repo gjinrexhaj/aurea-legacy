@@ -19,6 +19,8 @@ import './EditorPage.css';
 import { ConsolePanel } from '../ui/ConsolePanel.tsx';
 import { GuidePanel } from '../ui/GuidePanel.tsx';
 import {FilePanel} from "../ui/FilePanel.tsx";
+import { DeprecationNotice } from '../ui/DeprecationNotice.tsx';
+import { DeprecationToast } from '../ui/DeprecationToast.tsx';
 import { DocumentProvider } from '../context/DocumentContext.tsx';
 import { useDocument } from '../context/DocumentContext.tsx';
 import {
@@ -374,6 +376,8 @@ export default function EditorPage() {
         onHistoryChange={setHistory}
       />
       <div className={`app${isDarkMode ? ' app-dark' : ''}`}>
+        <DeprecationNotice oncePerSession />
+        <DeprecationToast />
         <div className="layout-outer">
           <Layout
             model={model}

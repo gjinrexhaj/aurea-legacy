@@ -1,0 +1,111 @@
+/* Shown on both the landing page and the editor. Inside `.app` it follows the
+   editor theme; on the landing page, which has no `--editor-*` tokens, the
+   light fallbacks apply. */
+
+body:has(.deprecation-notice[open]) {
+  overflow: hidden;
+}
+
+.deprecation-notice {
+  box-sizing: border-box;
+  width: min(600px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  border: 3px solid #f5a800;
+  border-radius: var(--editor-radius-m, 5px);
+  background: var(--editor-bg-raised, #ffffff);
+  color: var(--editor-ink, #000000);
+  font-family: var(--editor-font-body, 'IBM Plex Sans', sans-serif);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.5);
+}
+.deprecation-notice:focus {
+  outline: none;
+}
+.deprecation-notice::backdrop {
+  background: rgba(0, 0, 0, 0.75);
+}
+
+.deprecation-notice-banner {
+  padding: 12px 32px;
+  background: #f5a800;
+  color: #000000;
+  font-family: var(--editor-font-mono, 'IBM Plex Mono', monospace);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.deprecation-notice-body {
+  padding: 32px;
+}
+
+.deprecation-notice h2 {
+  margin: 0 0 16px;
+  color: inherit;
+  font-family: var(--editor-font-display, 'Space Grotesk', sans-serif);
+  font-size: clamp(26px, 5vw, 36px);
+  font-weight: 700;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.deprecation-notice p {
+  margin: 0 0 28px;
+  color: var(--editor-ink-dim, #3a3a3a);
+  font-size: 18px;
+  line-height: 1.5;
+}
+.deprecation-notice p a {
+  color: var(--editor-accent, #017dd3);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.deprecation-notice-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.deprecation-notice .deprecation-notice-primary,
+.deprecation-notice .deprecation-notice-dismiss {
+  flex: 1 1 auto;
+  box-sizing: border-box;
+  padding: 14px 20px;
+  border: 1px solid var(--editor-border, rgba(58, 58, 58, 0.18));
+  border-radius: var(--editor-radius-s, 3px);
+  background: transparent;
+  color: var(--editor-ink, #000000);
+  font-family: var(--editor-font-mono, 'IBM Plex Mono', monospace);
+  font-size: 14px;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease;
+}
+.deprecation-notice .deprecation-notice-dismiss:hover {
+  border-color: var(--editor-ink-faint, #707070);
+}
+.deprecation-notice .deprecation-notice-primary {
+  border-color: var(--editor-accent, #017dd3);
+  background: var(--editor-accent, #017dd3);
+  color: var(--ui-on-accent);
+  font-weight: 600;
+}
+.deprecation-notice .deprecation-notice-primary:hover {
+  border-color: var(--ui-accent-hover);
+  background: var(--ui-accent-hover);
+}
+.deprecation-notice a:focus-visible,
+.deprecation-notice button:focus-visible {
+  outline: 2px solid var(--editor-accent, #017dd3);
+  outline-offset: 3px;
+}
